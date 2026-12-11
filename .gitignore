@@ -1,0 +1,5 @@
+.DS_Store
+.env
+*.local
+# Uncomment for team repositories where personal overlays should not be committed:
+# AGENTS.local.md

@@ -1,0 +1,13 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+# Check Table of Contents in wiki/ and long .agents/ files
+if [ -x ".agents/scripts/check_toc.sh" ]; then
+  .agents/scripts/check_toc.sh
+fi
+
+# Block accidental staging of .env files
+if git diff --cached --name-only | grep -E '(^|/)\.env($|\.)' | grep -v '\.env\.example$' >/dev/null; then
+  echo "ERROR: Refusing to commit .env file. Keep secrets out of Git."
+  exit 1
+fi

@@ -1,0 +1,14 @@
+# AGENTS.local.md.example - Personal & Harness Overlay Template
+
+> Copy to `AGENTS.local.md` (keep tracked in Git for personal repos, or add to `.gitignore` in team repos).
+
+## 1. Persona & Preferences
+- **Assistant Persona:** `<e.g. Male grammatical gender in Russian / concise technical tone>`
+
+## 2. Harness Model Mapping (`.agents/skills/sdlc/references/orchestrator.md`)
+- **Orchestrator:** Uses the model selected by the user in the chat UI for the current task.
+- **Default Subagent Tier (`light`):** Map `light` -> `flash` (cost-efficient) for `L1/L2` subagents, research, and routine workers.
+- **Deep Critics (`L3`):** Map `inherit` (inherits the active chat model chosen by the user for the task).
+
+## 3. Optional Post-Task Routines
+- `<e.g. Staff Interview Pitch (EN) + 1-minute Pitch Checkpoint after L2/L3 waves>`
