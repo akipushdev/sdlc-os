@@ -1,19 +1,19 @@
 # Agentic OS (`agentic-os/`)
 
-> Контур управления знаниями, бэклогом и доставкой задач.
+> Knowledge base, backlog, and task delivery workspace (kept separate from application code).
 
-## Структура
+## Structure
 
 ```text
 agentic-os/
-├── README.md        # Карта и назначение контура
+├── README.md        # Overview and entrypoints
 ├── wiki/            # Single Point of Truth (index, decisions, glossary, architecture, domain)
-├── backlog/         # Очередь идей и фич с префиксом 0001_ (папки now/ -> next/ -> later/)
-├── tasks/           # История тикетов (00000_TASKS_INDEX.md + 00001_<slug>/)
-└── raw/             # Сырые источники, референсы, исследования
+├── backlog/         # Unnumbered feature queue with 0001_ prefixes (now/ -> next/ -> later/)
+├── tasks/           # Active and completed tickets (00000_TASKS_INDEX.md + 00001_<slug>/)
+└── raw/             # Unprocessed inputs, references, research notes
 ```
 
-## С чего начать
-- Карта знаний и правила разноса информации: [wiki/index.md](./wiki/index.md)
-- Бэклог и правила карточек: [backlog/index.md](./backlog/index.md)
-- Реестр задач: [tasks/00000_TASKS_INDEX.md](./tasks/00000_TASKS_INDEX.md)
+## Entrypoints
+- Knowledge map & Intake/Routing rules: [wiki/index.md](./wiki/index.md)
+- Backlog & card naming rules: [backlog/index.md](./backlog/index.md)
+- Task registry: [tasks/00000_TASKS_INDEX.md](./tasks/00000_TASKS_INDEX.md)

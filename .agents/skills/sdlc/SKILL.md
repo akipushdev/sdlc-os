@@ -1,6 +1,6 @@
 ---
 name: sdlc
-description: AI-orchestrated SDLC pipeline (L1 Fast / L2 Standard / L3 Deep) with optional Grill-Me discovery, independent Plan Review critic, Human Gates, and Wiki Sync + Retro closeout. Use whenever the user asks (in English or Russian, including voice dictation variants like "new task", "run SDLC", "work by SDLC", "новая задача", "работаем по SDLC", "силдси") to start a structured feature/task in this repository.
+description: AI-orchestrated SDLC pipeline (L1 Fast / L2 Standard / L3 Deep) with optional Grill-Me discovery, independent Plan Review critic, Human Gates, and Wiki Sync + Retro closeout. Use whenever the user asks to start a structured feature or task ("new task", "run SDLC", "work by SDLC").
 ---
 
 # Skill `sdlc` - AI-Orchestrated SDLC Pipeline
@@ -80,7 +80,7 @@ All task artifacts live in the task folder defined in `references/stack-profile.
 3. **Phase 3 - Independent Plan Review (`references/roles/plan_reviewer.md`):**
    - Launch a **fresh read-only subagent** (`research`) with `references/roles/plan_reviewer.md`, `01_requirements.md`, `02_spec_and_plan.md`, `AGENTS.md`, `stack-profile.md`.
    - Output: `03_plan_review.md` (`APPROVED | NEEDS_REVISION`, `BLOCKER / MAJOR / MINOR`). Fix `BLOCKER/MAJOR` before proceeding.
-   - **🔴 HARD GATE:** Present verdict and key findings. **STRICT RULE:** Do NOT start Phase 4 until the user explicitly writes **`выполняй`** (RU) or **`execute`** (EN) (or `OVERRIDE: <reason>` logged to `agentic-os/wiki/decisions.md`).
+   - **🔴 HARD GATE:** Present verdict and key findings. **STRICT RULE:** Do NOT start Phase 4 until the user explicitly writes **`execute`** (or `OVERRIDE: <reason>` logged to `agentic-os/wiki/decisions.md`).
 4. **Phase 4 - Implementation (`references/roles/implementer.md`):**
    - Execute batches (parallel only on disjoint directories; ask user before `Workspace: "share"` if overlapping files).
    - Run chosen verification commands from `references/stack-profile.md`.
@@ -92,7 +92,7 @@ All task artifacts live in the task folder defined in `references/stack-profile.
 
 ## 5. Track `L3 - Deep` (New Subsystem / Major Architecture)
 Same as `L2 - Standard`, except:
-- Phase 2 is split into **Tech Design** (`02_tech_design.md`, `🟡 SOFT GATE`) + **Independent Design Review** (`03_design_review.md`, `READY | BLOCKED`, `🔴 HARD GATE` if `BLOCKED`), followed by **Implementation Plan** (`04_implementation_plan.md`) + **Plan Review** (`05_plan_review.md`, `🔴 HARD GATE` for **`выполняй`** / **`execute`**).
+- Phase 2 is split into **Tech Design** (`02_tech_design.md`, `🟡 SOFT GATE`) + **Independent Design Review** (`03_design_review.md`, `READY | BLOCKED`, `🔴 HARD GATE` if `BLOCKED`), followed by **Implementation Plan** (`04_implementation_plan.md`) + **Plan Review** (`05_plan_review.md`, `🔴 HARD GATE` for **`execute`**).
 - **Phase 5 - Parallel Final Review:** Launch **3 separate read-only critics in parallel** (`code_reviewer`, `security_reviewer`, `tester`) using the `inherit` tier.
 
 ---

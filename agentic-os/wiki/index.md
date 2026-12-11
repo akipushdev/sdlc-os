@@ -1,43 +1,43 @@
 # Wiki & Knowledge Index
 
-> **Single Point of Truth** проекта `<PROJECT_NAME>`.
-> Каждый файл в `agentic-os/wiki/` начинается с оглавления (**Table of Contents**).
+> **Single Point of Truth** for `<PROJECT_NAME>`.
+> Every file inside `agentic-os/wiki/` starts with a **Table of Contents**.
 
 ## Table of Contents
-- [1. О проекте и целях](#1-о-проекте-и-целях)
-- [2. Карта знаний (`agentic-os/`)](#2-карта-знаний-agentic-os)
-- [3. Правила разноса новой информации (`Intake & Routing`)](#3-правила-разноса-новой-информации-intake--routing)
-- [4. Правила поддержки Wiki (`Wiki Hygiene`)](#4-правила-поддержки-wiki-wiki-hygiene)
+- [1. Project Overview & Goals](#1-project-overview--goals)
+- [2. Knowledge Map (`agentic-os/`)](#2-knowledge-map-agentic-os)
+- [3. Intake & Routing Rules](#3-intake--routing-rules)
+- [4. Wiki Hygiene Rules](#4-wiki-hygiene-rules)
 
 ---
 
-## 1. О проекте и целях
+## 1. Project Overview & Goals
 
-`<Краткое описание продукта, целевой аудитории и стратегии развития. Заполняется при init-sdlc.>`
+`<Short summary of the product, target users, and evolution strategy. Populated by init-sdlc.>`
 
 ---
 
-## 2. Карта знаний (`agentic-os/`)
+## 2. Knowledge Map (`agentic-os/`)
 
-| Зона | Назначение | Ключевые файлы |
+| Zone | Purpose | Key Files |
 |---|---|---|
-| **`wiki/`** | Актуальная проверенная истина проекта | [decisions.md](./decisions.md), [glossary.md](./glossary.md) |
-| **`backlog/`** | Очередь идей и фич (`0001_<slug>.md`) | [index.md](../backlog/index.md), `now/`, `next/`, `later/` |
-| **`tasks/`** | Взятые в работу и завершённые тикеты (`00001..000XX`) | [00000_TASKS_INDEX.md](../tasks/00000_TASKS_INDEX.md) |
-| **`raw/`** | Сырые материалы, референсы, транскрипты | `raw/` |
+| **`wiki/`** | Current verified truth of the project | [decisions.md](./decisions.md), [glossary.md](./glossary.md) |
+| **`backlog/`** | Unnumbered queue (`0001_<slug>.md`) | [index.md](../backlog/index.md), `now/`, `next/`, `later/` |
+| **`tasks/`** | Active and completed tickets (`00001..000XX`) | [00000_TASKS_INDEX.md](../tasks/00000_TASKS_INDEX.md) |
+| **`raw/`** | Raw inputs, references, transcripts | `raw/` |
 
 ---
 
-## 3. Правила разноса новой информации (`Intake & Routing`)
+## 3. Intake & Routing Rules
 
-1. **Сырой источник** (статья, транскрипт, черновые заметки) -> `agentic-os/raw/`.
-2. **Новая идея фичи или улучшение** -> отдельный файл `000X_<slug>.md` в `agentic-os/backlog/{now,next,later}/`.
-3. **Зафиксированное решение или изменение архитектуры** -> обновляет `agentic-os/wiki/decisions.md` и затронутые файлы `wiki/`.
-4. **Задача, взятая в работу** -> папка `agentic-os/tasks/0000X_<slug>/` + запись в `00000_TASKS_INDEX.md`.
+1. **Raw input** (article, talk transcript, rough notes) -> `agentic-os/raw/`.
+2. **New feature idea or improvement** -> standalone file `000X_<slug>.md` inside `agentic-os/backlog/{now,next,later}/`.
+3. **Verified decision or architecture change** -> update `agentic-os/wiki/decisions.md` and affected `wiki/` files.
+4. **Task taken into execution** -> create `agentic-os/tasks/0000X_<slug>/` + register in `00000_TASKS_INDEX.md`.
 
 ---
 
-## 4. Правила поддержки Wiki (`Wiki Hygiene`)
+## 4. Wiki Hygiene Rules
 
-- **Table of Contents (ToC):** каждый файл в `wiki/` и любой документ >80 строк обязан начинаться с оглавления.
-- **Проверка противоречий:** при обновлении `wiki/` проверять и исправлять устаревшие утверждения сразу.
+- **Table of Contents (ToC):** every file in `wiki/` and any document >80 lines MUST start with a ToC.
+- **Contradiction Check:** when updating `wiki/`, check and fix stale statements immediately.

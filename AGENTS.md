@@ -44,7 +44,7 @@ All project knowledge and delivery state live under `agentic-os/`:
 - **`L1 - Fast`:** 1-3 files / small fix -> 1-paragraph mini-plan (`SOFT GATE`) -> implement -> targeted checks.
 - **`L2 - Standard`:** feature / wave -> `01_requirements.md` -> `02_spec_and_plan.md` -> independent `Plan Review` (`HARD GATE`) -> implement -> `Final Review` -> `Wiki Sync & Retro`.
 - **`L3 - Deep`:** new subsystem / major architecture / raw idea -> optional `Grill-Me` (`00_product_brief.md`) -> `Tech Design + Review` -> `Plan + Review` -> implement -> `3 Parallel Critics` -> `Wiki Sync & Retro`.
-- **Strict `HARD GATE` Rule:** Never start Phase 4 (Implementation) without the explicit trigger keyword **`выполняй`** (RU) or **`execute`** (EN), or `OVERRIDE: <reason>` logged in `agentic-os/wiki/decisions.md`.
+- **Strict `HARD GATE` Rule:** Never start Phase 4 (Implementation) without the explicit trigger keyword **`execute`** (or `OVERRIDE: <reason>` logged in `agentic-os/wiki/decisions.md`).
 
 ---
 

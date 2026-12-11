@@ -1,6 +1,6 @@
 ---
 name: init-sdlc
-description: Interactive onboarding wizard to configure SDLC OS for a new or existing project (topology, language mode, product goal, active skills, AGENTS.local.md policy, and git hooks). Use whenever the user asks to initialize or set up SDLC OS ("initialize SDLC OS", "init sdlc", "инициализируй SDLC OS", "настрой SDLC").
+description: Interactive onboarding wizard to configure SDLC OS for a new or existing project (topology, language mode, product goal, active skills, AGENTS.local.md policy, and git hooks). Use whenever the user asks to initialize or set up SDLC OS ("initialize SDLC OS", "init sdlc", "setup SDLC").
 ---
 
 # Skill `init-sdlc` - Project Onboarding Wizard
@@ -55,7 +55,8 @@ Ask the user concisely (group into 1-2 short turns or `ask_question`, never over
 2. Update `.agents/skills/sdlc/references/stack-profile.md` with target repository paths and verification commands.
 3. Populate `agentic-os/wiki/index.md` with the project overview and goals, and optionally seed initial cards in `agentic-os/backlog/now/` (`0001_<slug>.md`).
 4. **Language Enforcement:**
-   - If `RU Chat + EN Project` or `EN Only` was chosen: translate `agentic-os/README.md`, `agentic-os/wiki/index.md`, `agentic-os/backlog/index.md`, and `AGENTS.md` cleanly into English (zero Russian words in repo files), and **delete** `.agents/skills/technical-writing/`.
+   - If `RU Chat + EN Project` or `EN Only` was chosen: keep all repository files strictly in English and **delete** `.agents/skills/technical-writing/`.
+   - If `RU Docs + EN Code` was chosen: localize `agentic-os/` docs into Russian and optionally add the Russian `HARD GATE` trigger keyword alongside `execute`.
 5. **Skill Pruning:** Delete any optional skill directories the user turned off (`pr-review/`, `hotfix/`, `technical-writing/`).
 6. Create `AGENTS.local.md` from `AGENTS.local.md.example` (and update `.gitignore` if team repo).
 7. Run `.agents/scripts/setup_hooks.sh` (if `.git/` exists) and `.agents/scripts/check_toc.sh` to verify clean setup.

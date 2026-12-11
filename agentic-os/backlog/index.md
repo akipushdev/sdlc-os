@@ -1,26 +1,26 @@
 # Backlog
 
-> Очередь идей, фич и инициатив. Каждая задача хранится отдельным файлом в папке своего горизонта (`now/`, `next/`, `later/`).
+> Feature queue and initiatives. Each item lives as a standalone file inside its horizon folder (`now/`, `next/`, `later/`).
 
 ## Table of Contents
-- [1. Горизонты планирования](#1-горизонты-планирования)
-- [2. Правила именования и переноса](#2-правила-именования-и-переноса)
+- [1. Planning Horizons](#1-planning-horizons)
+- [2. Naming & Promotion Rules](#2-naming--promotion-rules)
 
 ---
 
-## 1. Горизонты планирования
+## 1. Planning Horizons
 
-| Папка | Горизонт | Назначение |
+| Folder | Horizon | Purpose |
 |---|---|---|
-| **`now/`** | `NOW` | Ближайшие задачи на следующие 1 - 2 сессии |
-| **`next/`** | `NEXT` | Следующая продуктовая/техническая волна |
-| **`later/`** | `LATER` | Будущие идеи и этап масштабирования |
-| **`refs/`** | `REFS` | Инженерные заметки, привязанные к карточкам |
+| **`now/`** | `NOW` | Immediate tasks for the next 1 - 2 sessions |
+| **`next/`** | `NEXT` | Next product or technical wave |
+| **`later/`** | `LATER` | Future ideas and scaling stage |
+| **`refs/`** | `REFS` | Engineering references linked to backlog cards |
 
 ---
 
-## 2. Правила именования и переноса
+## 2. Naming & Promotion Rules
 
-1. Каждая новая карточка получает 4-значный префикс порядка создания внутри папки: `0001_<slug>.md`, `0002_<slug>.md` (используйте `.agents/scripts/next_id.sh backlog <now|next|later>`).
-2. При переносе между горизонтами карточка переезжает в целевую папку со следующим свободным `000X_` номером.
-3. При взятии в работу задаче присваивается 5-значный ID в `agentic-os/tasks/0000X_<slug>/` и запись в `00000_TASKS_INDEX.md`.
+1. Every new card gets a 4-digit creation order prefix inside its folder: `0001_<slug>.md`, `0002_<slug>.md` (use `.agents/scripts/next_id.sh backlog <now|next|later>`).
+2. When promoting between horizons, move the card to the target folder with the next free `000X_` prefix.
+3. When taken into execution, assign a 5-digit ticket ID in `agentic-os/tasks/0000X_<slug>/` and record it in `00000_TASKS_INDEX.md`.

@@ -41,5 +41,5 @@ sdlc-os/
 
 1. Clone or copy this template into your project workspace (alongside your service repos for `Multi-Repo Hub`, or into the repo root for `Embedded`).
 2. Open the workspace in your AI coding agent and say:
-   > **"Initialize SDLC OS"** *(or «Инициализируй SDLC OS»)*
+   > **"Initialize SDLC OS"**
 3. The `init-sdlc` skill will configure topology, language mode (`RU Docs + EN Code` / `RU Chat + EN Project` / `EN Only`), active skills, `AGENTS.md`, `stack-profile.md`, and starter `agentic-os/wiki/index.md`.
